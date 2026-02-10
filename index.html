@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Programa Auxílio Trans Vilgno</title>
+  <style>
+    * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg,
+        #e40303,
+        #ff8c00,
+        #ffed00,
+        #008026,
+        #004dff,
+        #750787
+      );
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .card {
+      background: #ffffff;
+      width: 100%;
+      max-width: 420px;
+      border-radius: 18px;
+      padding: 28px 26px 32px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+      text-align: center;
+      animation: pop 0.6s ease;
+    }
+    @keyframes pop {
+      from { transform: scale(0.9); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: linear-gradient(90deg,
+        #e40303,
+        #ff8c00,
+        #ffed00,
+        #008026,
+        #004dff,
+        #750787
+      );
+      color: #fff;
+      font-weight: bold;
+      font-size: 12px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 10px 0 6px;
+      font-size: 26px;
+      color: #222;
+    }
+    p {
+      margin: 0 0 18px;
+      color: #555;
+      font-size: 14px;
+    }
+    form { text-align: left; }
+    label {
+      display: block;
+      font-size: 12px;
+      color: #444;
+      margin-bottom: 4px;
+      margin-top: 12px;
+    }
+    input {
+      width: 100%;
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid #ddd;
+      outline: none;
+      font-size: 14px;
+    }
+    input:focus {
+      border-color: #750787;
+      box-shadow: 0 0 0 2px rgba(117,7,135,0.15);
+    }
+    button {
+      width: 100%;
+      margin-top: 18px;
+      padding: 14px;
+      border-radius: 12px;
+      border: none;
+      background: linear-gradient(90deg,
+        #e40303,
+        #ff8c00,
+        #ffed00,
+        #008026,
+        #004dff,
+        #750787
+      );
+      color: #fff;
+      font-size: 15px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover { opacity: 0.9; }
+    .foot {
+      margin-top: 16px;
+      font-size: 11px;
+      color: #777;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  
+    
+
+    <section class="card">
+      <div class="badge">ATENDIMENTO DIGITAL</div>
+      <h1>Programa Auxílio Trans Vilgno</h1>
+      <p class="info">Preencha corretamente os dados para validação automática.</p>
+
+      <form onsubmit="event.preventDefault(); document.querySelector('.loading').style.display='block'; setTimeout(()=>{ alert('Cadastro recebido! Protocolo: AT-'+Math.floor(Math.random()*900000+100000)); document.querySelector('.loading').style.display='none'; }, 1600);">
+        <label>Nome completo</label>
+        <input type="text" placeholder="Digite seu nome" required />
+
+        <label>CPF</label>
+        <input type="text" placeholder="000.000.000-00" required />
+
+        <label>Data de nascimento</label>
+        <input type="date" required />
+
+        <label>WhatsApp</label>
+        <input type="tel" placeholder="(00) 90000-0000" required />
+
+        <label>Identidade de gênero</label>
+        <select required>
+          <option value="">Selecione</option>
+          <option>Mulher trans</option>
+          <option>Homem trans</option>
+          <option>Não-binárie</option>
+          <option>Outro</option>
+        </select>
+
+        <label>Renda mensal</label>
+        <select required>
+          <option value="">Selecione</option>
+          <option>Até 1 salário mínimo</option>
+          <option>Até 2 salários mínimos</option>
+          <option>Acima de 2 salários mínimos</option>
+        </select>
+
+        <button type="submit">CADASTRE-SE AQUI</button>
+      </form>
+
+      <div class="loading">Validando informações…</div>
+    </section>
+
+    <div class="foot">© 2026 • Programa Auxílio Trans Vilgno • Inclusão e respeito</div>
+  
+</body>
+</html>
